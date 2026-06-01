@@ -1,26 +1,30 @@
 # DDJ-SR2 Standalone Conversion
 
-Turning a Pioneer **DDJ-SR2 + Serato** setup into a portable, "standalone-like" rig that removes the **laptop logistics** – without modifying the controller and without leaving Serato.
+Turning a Pioneer **DDJ-SR2 + Serato** setup into an integrated, **XDJ-RX3-style** unit – a screen mounted on the controller and the computer hidden – without modifying the controller and without leaving Serato.
 
 ## The idea
 
-The DDJ-SR2 is a great controller, but it needs a laptop running Serato. This project replaces the *general-purpose laptop and its setup ritual* with a dedicated, pre-configured, mounted x86 brain plus a screen and power, so the rig is effectively "power on and play."
+The DDJ-SR2 needs a laptop running Serato. This project hides a small computer and mounts a screen **on** the controller (centred above the mixer, like an XDJ), so the whole thing reads as one standalone piece and you browse/load tracks from the controller itself.
 
-## Key constraints (verified during research)
+## Key facts (verified during research)
 
-- **Serato DJ Pro runs only on x86-64 Windows/macOS** – not Linux, not Raspberry Pi/ARM, not Windows-on-ARM. So any Serato-preserving build uses an x86 PC; "no laptop" really means "no laptop *logistics*."
-- **The DDJ-SR2 is not USB bus-powered.** It needs its own 12 V / 2 A (24 W) adapter (barrel 5.0 × 3.3 mm); USB-B 2.0 carries data only, requires the Pioneer driver, and should not go through a hub.
+- **Serato DJ Pro runs only on x86-64 Windows/macOS** – not Linux, not Raspberry Pi/ARM. So the hidden brain is a small **x86 mini PC**; "no laptop" means no *visible, general-purpose* laptop, not "no x86 PC."
+- **The DDJ-SR2 is not USB bus-powered** – it needs its own 12 V/2 A (24 W) adapter (barrel 5.0 × 3.3 mm); USB-B 2.0 carries data only, needs the Pioneer driver, no hubs.
+- **The SR2 already browses Serato:** its rotary selector + Load buttons navigate and load tracks, so the mounted screen can be **non-touch** – it just displays Serato.
 - Connecting the DDJ-SR2 hardware-unlocks Serato DJ Pro for free; it runs fully offline after a one-time activation.
 
 ## Approach
 
-A refurbished **Intel i5 laptop as a dedicated brain** running Serato: proven lid-open first, then run lid-closed behind an 11.6" touchscreen for the standalone look. The controller stays unmodified on its own 12 V rail, the music library lives pre-analysed on a USB SSD, and power comes from mains with an optional AC power station as a battery bonus.
+- **Brain:** a hidden compact **Ryzen 5 mini PC** running Serato (small enough to tuck behind the screen, strong enough for occasional stems – where a cheaper N100 is a gamble).
+- **Screen:** a **10.1" non-touch HDMI monitor** centred above the mixer.
+- **Mount:** a **clamp-on bridge** gripping the rear lip with padded jaws – fully removable, no mods to the controller.
+- **Interaction:** browse/load with the SR2's own rotary selector + Load buttons.
 
-The make-or-break question for any build like this: **can a cheap x86 machine run Serato – including occasional stems – with zero audio dropouts?** Prove that on the bench before buying anything else.
+The make-or-break question for any build like this: **can a small x86 machine run Serato – including occasional stems – with zero audio dropouts?** Prove that on the bench before buying the screen or building the bracket.
 
 ## Status
 
-Research and planning complete; build pending. Detailed design notes, BOM, and decision records are kept locally and are not published here.
+Research and planning complete; build pending. Detailed design notes, mechanical drawings, BOM, and decision records are kept locally and not published here.
 
 ---
 
