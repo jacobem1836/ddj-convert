@@ -15,7 +15,7 @@ The DDJ-SR2 needs a laptop running Serato. This project hides a small computer a
 
 ## Approach
 
-- **Brain:** a hidden compact **Ryzen 5 mini PC** running Serato (small enough to tuck behind the screen, strong enough for occasional stems – where a cheaper N100 is a gamble).
+- **Brain:** a hidden **Intel N100 mini PC** running Serato (cheap, runs 2-deck comfortably; bench-test occasional stems early, with a Ryzen 5 mini PC as the drop-in fallback).
 - **Screen:** a **10.1" non-touch HDMI monitor** centred above the mixer.
 - **Mount:** a **clamp-on bridge** gripping the rear lip with padded jaws – fully removable, no mods to the controller.
 - **Interaction:** browse/load with the SR2's own rotary selector + Load buttons.
